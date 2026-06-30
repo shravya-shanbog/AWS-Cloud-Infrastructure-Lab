@@ -28,6 +28,23 @@ To learn the fundamentals of AWS cloud infrastructure by creating and managing c
 - Security Groups
 
 ## Screenshots
+## Screenshots
+
+### EC2 Dashboard
+
+(Add image here)
+
+### IAM Users
+
+(Add image here)
+
+### Security Groups
+
+(Add image here)
+
+### VPC Dashboard
+
+(Add image here)
 
 (Add screenshots here after completing the lab.)
 
